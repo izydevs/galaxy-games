@@ -1,44 +1,231 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Galaxy Games Privacy Policy</title>
-<style>
-  :root { --bg: #0b1033; --card: #151c52; --text: #eef0ff; --muted: #a9b0e0; --accent: #ffd23f; color-scheme: dark; }
-  body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; padding: 32px 16px; }
-  main { max-width: 720px; margin: 0 auto; background: var(--card); border-radius: 16px; padding: 24px 24px 32px; }
-  h1 { margin-top: 0; line-height: 1.2; }
-  h2 { color: var(--accent); font-size: 20px; margin-top: 28px; }
-  p, li { color: var(--text); }
-  .muted { color: var(--muted); }
-  a { color: var(--accent); }
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Privacy Policy for Galaxy Games (com.izydevs.galaxygames) by techizy developers." />
+  <title>Galaxy Games Privacy Policy | techizy developers</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #2563eb;
+      --accent-hover: #1d4ed8;
+      --badge-bg: #eff6ff;
+      --badge-text: #1e40af;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f172a;
+        --surface: #1e293b;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #334155;
+        --accent: #60a5fa;
+        --accent-hover: #93c5fd;
+        --badge-bg: #1e3a8a;
+        --badge-text: #dbeafe;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 2rem 1rem;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      color: var(--text);
+      background-color: var(--bg);
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 2.25rem 2.5rem;
+      box-shadow: 0 4px 20px rgba(15, 23, 42, 0.05);
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1.25rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      background: var(--badge-bg);
+      color: var(--badge-text);
+      margin-bottom: 0.6rem;
+    }
+
+    h1 {
+      margin: 0 0 0.4rem;
+      font-size: 1.9rem;
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+    }
+
+    .updated {
+      margin: 0;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    h2 {
+      margin: 2rem 0 0.75rem;
+      font-size: 1.25rem;
+      line-height: 1.35;
+      letter-spacing: -0.01em;
+    }
+
+    p {
+      margin: 0 0 1rem;
+    }
+
+    ul {
+      margin: 0.5rem 0 1.25rem;
+      padding-left: 1.35rem;
+    }
+
+    li {
+      margin-bottom: 0.65rem;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.9em;
+      padding: 0.15rem 0.4rem;
+      border-radius: 5px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    a:hover {
+      color: var(--accent-hover);
+    }
+
+    footer {
+      margin-top: 2.25rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 1rem 0.75rem;
+      }
+
+      .container {
+        padding: 1.5rem 1.25rem;
+      }
+
+      h1 {
+        font-size: 1.55rem;
+      }
+    }
+  </style>
 </head>
 <body>
-<main>
-  <h1>Galaxy Games Privacy Policy</h1>
-  <p class="muted">Last updated: 1 December 2026</p>
+  <main class="container">
+    <header>
+      <span class="badge">techizy developers</span>
+      <h1>Galaxy Games Privacy Policy</h1>
+      <p class="updated"><strong>Last updated:</strong> 1 December 2026</p>
+    </header>
 
-  <p>Galaxy Games is a set of learning games for children aged 5 to 15, made by techizy developers. This policy covers the Galaxy Games Android app (<code>com.izydevs.galaxygames</code>) and this website.</p>
+    <section>
+      <p>
+        <strong>Galaxy Games</strong> is a set of learning games for children aged 5 to 15, made by
+        <strong>techizy developers</strong>. This policy covers the Galaxy Games Android app
+        (<code>com.izydevs.galaxygames</code>) and this website.
+      </p>
+    </section>
 
-  <h2>The Android app</h2>
-  <ul>
-    <li><strong>We collect no personal information.</strong> The app has no sign-up, no accounts, no chat and no way for children to share anything.</li>
-    <li><strong>No ads, no analytics, no tracking.</strong> The app contains no advertising or analytics code.</li>
-    <li><strong>Progress stays on the device.</strong> Stars and best scores are saved only on the phone or tablet. They are deleted when the app is uninstalled. We never receive them.</li>
-    <li><strong>Spoken words</strong> use the device's own text-to-speech voice.</li>
-    <li><strong>Internet use.</strong> The games are built into the app and work offline. When online, the app loads its two fonts from Google Fonts. Like any web request, this lets Google see the device's IP address; see <a href="https://developers.google.com/fonts/faq/privacy">Google Fonts privacy</a>. No other information is sent.</li>
-  </ul>
+    <section>
+      <h2>The Android App (<code>com.izydevs.galaxygames</code>)</h2>
+      <ul>
+        <li>
+          <strong>We collect no personal information.</strong> The app has no sign-up, no accounts,
+          no chat, and no way for children to share anything.
+        </li>
+        <li>
+          <strong>No ads, no analytics, no tracking.</strong> The app contains no advertising or analytics code.
+        </li>
+        <li>
+          <strong>Progress stays on the device.</strong> Stars and best scores are saved only on the phone
+          or tablet. They are deleted when the app is uninstalled. We never receive them.
+        </li>
+        <li>
+          <strong>Spoken words.</strong> Spoken words use the device's own text-to-speech voice locally.
+        </li>
+        <li>
+          <strong>Internet use.</strong> The games are built into the app and work offline. When online,
+          the app loads its two fonts from Google Fonts. Like any web request, this lets Google see the
+          device's IP address; see the
+          <a href="https://developers.google.com/fonts/faq/privacy" target="_blank" rel="noopener noreferrer">Google Fonts Privacy FAQ</a>
+          and
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.
+          No other information is sent.
+        </li>
+      </ul>
+    </section>
 
-  <h2>This website</h2>
-  <p>The website shows Google AdSense ads. Because it is made for children, ads are requested as non-personalised, which means they are not based on a visitor's past browsing. Google may still use cookies or similar technology to show ads, limit how often an ad appears and prevent fraud. See <a href="https://policies.google.com/technologies/ads">how Google uses information in ads</a>. Game progress on the website is saved only in the browser.</p>
+    <section>
+      <h2>This Website</h2>
+      <p>
+        The website shows Google AdSense ads. Because it is made for children, ads are requested as
+        <strong>non-personalised</strong>, which means they are not based on a visitor's past browsing.
+        Google may still use cookies or similar technology to show ads, limit how often an ad appears,
+        and prevent fraud. See
+        <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">how Google uses information from sites or apps that use our services</a>.
+      </p>
+      <p>
+        Game progress on the website is saved only in the browser.
+      </p>
+    </section>
 
-  <h2>Children</h2>
-  <p>We do not knowingly collect personal information from anyone, including children under 13. Parents with questions can contact us using the developer email on the app's Google Play page, and we will reply.</p>
+    <section>
+      <h2>Children</h2>
+      <p>
+        We do not knowingly collect personal information from anyone, including children under 13.
+        Parents with questions can contact us using the developer email listed on the app's Google Play page,
+        and we will reply.
+      </p>
+    </section>
 
-  <h2>Changes</h2>
-  <p>If this policy changes, we will update this page and the date at the top.</p>
-</main>
+    <section>
+      <h2>Changes</h2>
+      <p>
+        If this policy changes, we will update this page and the date at the top.
+      </p>
+    </section>
+
+    <footer>
+      &copy; 2026 techizy developers &middot; Galaxy Games (<code>com.izydevs.galaxygames</code>)
+    </footer>
+  </main>
 </body>
 </html>
